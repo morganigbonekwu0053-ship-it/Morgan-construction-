@@ -1,0 +1,101 @@
+/* =======================================
+   RESPONSIVE DESIGN
+======================================= */
+
+@media(max-width:768px){
+
+    body{
+
+        font-size:16px;
+
+    }
+
+}
+@media(min-width:900px){
+
+.about-content{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+align-items:center;
+
+gap:60px;
+
+}
+
+}
+@media (min-width:900px){
+
+.projects-grid{
+
+grid-template-columns:repeat(3,1fr);
+
+}
+
+}
+@media (min-width:900px){
+
+.stats-grid{
+
+grid-template-columns:repeat(4,1fr);
+
+}
+
+}
+@media (min-width:900px){
+
+.testimonial-grid{
+
+grid-template-columns:repeat(3,1fr);
+
+}
+
+}
+@media (min-width:900px){
+
+.footer-grid{
+
+grid-template-columns:repeat(4,1fr);
+
+}
+
+}
+@media (min-width:900px){
+
+#menu-button{
+
+display:none;
+
+}
+
+#navigation{
+
+display:block;
+
+background:transparent;
+
+}
+
+#navigation ul{
+
+display:flex;
+
+justify-content:flex-end;
+
+align-items:center;
+
+gap:25px;
+
+padding:0;
+
+}
+
+#navigation li{
+
+margin:0;
+
+}
+
+}
